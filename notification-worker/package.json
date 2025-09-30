@@ -1,0 +1,23 @@
+{
+  "name": "notification-worker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "pnpm run clean && tsc",
+    "start": "NODE_ENV=production node dist/notification-worker.js",
+    "dev": "nodemon --watch 'src/**/*.ts' --exec 'ts-node' src/notification-worker.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "dependencies": {
+    "@types/node": "^24.3.1",
+    "redis": "^5.8.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
